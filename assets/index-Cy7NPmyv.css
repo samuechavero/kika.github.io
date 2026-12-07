@@ -1067,9 +1067,6 @@ video {
 .min-h-4 {
   min-height: 1rem;
 }
-.min-h-dvh {
-  min-height: 100dvh;
-}
 .min-h-screen {
   min-height: 100vh;
 }
@@ -2627,11 +2624,6 @@ video {
   color: oklch(var(--accent-foreground) / var(--tw-text-opacity, 1));
 }
 
-.hover\:text-background:hover {
-  --tw-text-opacity: 1;
-  color: oklch(var(--background) / var(--tw-text-opacity, 1));
-}
-
 .hover\:text-foreground:hover {
   --tw-text-opacity: 1;
   color: oklch(var(--foreground) / var(--tw-text-opacity, 1));
@@ -2740,20 +2732,8 @@ video {
   outline-offset: 2px;
 }
 
-.focus-visible\:outline:focus-visible {
-  outline-style: solid;
-}
-
 .focus-visible\:outline-1:focus-visible {
   outline-width: 1px;
-}
-
-.focus-visible\:outline-2:focus-visible {
-  outline-width: 2px;
-}
-
-.focus-visible\:outline-offset-2:focus-visible {
-  outline-offset: 2px;
 }
 
 .focus-visible\:outline-ring:focus-visible {
@@ -2821,10 +2801,6 @@ video {
 
 .disabled\:opacity-50:disabled {
   opacity: 0.5;
-}
-
-.disabled\:opacity-60:disabled {
-  opacity: 0.6;
 }
 
 .group\/menu-item:focus-within .group-focus-within\/menu-item\:opacity-100 {

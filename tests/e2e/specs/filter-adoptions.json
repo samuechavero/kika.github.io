@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "filter-adoptions",
+    "kind": "interactive",
+    "goal": "Filter the adoption grid by animal type and see the matching cards",
+    "requirementIndexes": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "acceptanceCriteriaIndexes": [
+      7
+    ],
+    "steps": [
+      "Open the page",
+      "Press Adopciones",
+      "Press Gatos",
+      "Press Perros"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Kika Rescates"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Nuestros Rescataditos"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Michi"
+      },
+      {
+        "afterStep": 2,
+        "expectNoText": "Pochi"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Pochi"
+      }
+    ]
+  }
+}

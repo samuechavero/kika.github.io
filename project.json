@@ -1,0 +1,22 @@
+{
+  "overview": "A warm, single-page Spanish site for Kika Rescates, a non-profit animal rescue foundation in Córdoba Capital, with adoption listings, an urgent rescue report form and WhatsApp contact.",
+  "features": [
+    "Sticky navbar with logo, section links and an urgent WhatsApp button",
+    "Hero with the rescue-and-adopt message and dual calls to action",
+    "Quick rescue report form that sends a formatted alert to WhatsApp",
+    "Filterable grid of animals looking for a home with WhatsApp inquiries",
+    "How to help cards: adopt, foster and donate with a copyable alias",
+    "Instagram community banner and footer with contact links",
+    "Floating WhatsApp button on every screen"
+  ],
+  "category": "landing-page",
+  "tags": [
+    "animal-rescue",
+    "non-profit",
+    "adoption",
+    "spanish",
+    "cordoba",
+    "whatsapp"
+  ],
+  "last_updated": "2026-12-07T20:54:19.770Z"
+}

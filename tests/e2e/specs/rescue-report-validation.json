@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "rescue-report-validation",
+    "kind": "interactive",
+    "goal": "The rescue form refuses an empty submission and shows validation messages",
+    "requirementIndexes": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "acceptanceCriteriaIndexes": [
+      5,
+      6
+    ],
+    "steps": [
+      "Open the page",
+      "Press Reportar Rescate",
+      "Press Enviar alerta por WhatsApp"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Kika Rescates"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "¿Viste un callejero en peligro? Reportalo acá"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Contanos en qué zona o barrio está."
+      }
+    ]
+  }
+}

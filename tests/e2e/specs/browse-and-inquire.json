@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "browse-and-inquire",
+    "kind": "interactive",
+    "goal": "Open the page, move through its sections and inquire about an animal on WhatsApp",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8,
+      11
+    ],
+    "steps": [
+      "Open the page",
+      "Press Adopciones",
+      "Press Consultar por Pochi",
+      "Press Cómo Ayudar",
+      "Press Reportar Rescate"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Kika Rescates"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Rescatá, da amor. Adoptá, no compres."
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Nuestros Rescataditos"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Pochi"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Hay muchas formas de sumarte"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "¿Viste un callejero en peligro? Reportalo acá"
+      }
+    ]
+  }
+}

@@ -1,0 +1,193 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Nunito";
+  src: url("/assets/fonts/Nunito.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("/assets/fonts/GeistMono.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --font-display: "Nunito", sans-serif;
+    --font-body: "DM Sans", sans-serif;
+    --font-mono: "Geist Mono", monospace;
+    --radius: 1rem;
+
+    /* Warm cream paper + charcoal ink */
+    --background: 0.985 0.012 78;
+    --foreground: 0.2 0.012 45;
+    --card: 0.995 0.006 80;
+    --card-foreground: 0.2 0.012 45;
+    --popover: 0.995 0.006 80;
+    --popover-foreground: 0.2 0.012 45;
+
+    /* Rose pink brand */
+    --primary: 0.66 0.19 350;
+    --primary-foreground: 0.99 0.008 350;
+
+    /* Blush secondary / soft muted */
+    --secondary: 0.95 0.025 350;
+    --secondary-foreground: 0.3 0.03 350;
+    --muted: 0.955 0.012 75;
+    --muted-foreground: 0.48 0.02 45;
+
+    /* Accent = WhatsApp green for urgent actions */
+    --accent: 0.72 0.17 150;
+    --accent-foreground: 0.16 0.03 150;
+
+    --destructive: 0.58 0.2 25;
+    --destructive-foreground: 0.99 0.008 25;
+
+    --success: 0.72 0.17 150;
+    --success-foreground: 0.16 0.03 150;
+    --warning: 0.8 0.14 78;
+    --warning-foreground: 0.26 0.05 78;
+
+    /* Charcoal hand-drawn borders */
+    --border: 0.3 0.014 45;
+    --input: 0.88 0.014 60;
+    --ring: 0.66 0.19 350;
+
+    --chart-1: 0.66 0.19 350;
+    --chart-2: 0.72 0.17 150;
+    --chart-3: 0.8 0.14 78;
+    --chart-4: 0.62 0.14 25;
+    --chart-5: 0.55 0.1 300;
+
+    --sidebar: 0.985 0.012 78;
+    --sidebar-foreground: 0.2 0.012 45;
+    --sidebar-primary: 0.66 0.19 350;
+    --sidebar-primary-foreground: 0.99 0.008 350;
+    --sidebar-accent: 0.95 0.025 350;
+    --sidebar-accent-foreground: 0.3 0.03 350;
+    --sidebar-border: 0.3 0.014 45;
+    --sidebar-ring: 0.66 0.19 350;
+  }
+
+  .dark {
+    --background: 0.17 0.012 40;
+    --foreground: 0.94 0.01 70;
+    --card: 0.22 0.016 40;
+    --card-foreground: 0.94 0.01 70;
+    --popover: 0.22 0.016 40;
+    --popover-foreground: 0.94 0.01 70;
+
+    --primary: 0.72 0.17 350;
+    --primary-foreground: 0.17 0.012 350;
+
+    --secondary: 0.27 0.025 350;
+    --secondary-foreground: 0.9 0.01 350;
+    --muted: 0.27 0.014 45;
+    --muted-foreground: 0.66 0.012 60;
+
+    --accent: 0.74 0.16 150;
+    --accent-foreground: 0.17 0.03 150;
+
+    --destructive: 0.66 0.19 25;
+    --destructive-foreground: 0.17 0.012 25;
+
+    --success: 0.74 0.16 150;
+    --success-foreground: 0.17 0.03 150;
+    --warning: 0.82 0.14 78;
+    --warning-foreground: 0.17 0.03 78;
+
+    --border: 0.34 0.016 45;
+    --input: 0.34 0.016 45;
+    --ring: 0.72 0.17 350;
+
+    --chart-1: 0.72 0.17 350;
+    --chart-2: 0.74 0.16 150;
+    --chart-3: 0.82 0.14 78;
+    --chart-4: 0.66 0.14 25;
+    --chart-5: 0.6 0.1 300;
+
+    --sidebar: 0.22 0.016 40;
+    --sidebar-foreground: 0.94 0.01 70;
+    --sidebar-primary: 0.72 0.17 350;
+    --sidebar-primary-foreground: 0.17 0.012 350;
+    --sidebar-accent: 0.27 0.025 350;
+    --sidebar-accent-foreground: 0.9 0.01 350;
+    --sidebar-border: 0.34 0.016 45;
+    --sidebar-ring: 0.72 0.17 350;
+  }
+
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition-property: color, background-color, border-color,
+      text-decoration-color, fill, stroke, outline-color, opacity, box-shadow,
+      transform, filter, backdrop-filter;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Hand-drawn sticker border: charcoal 2px with a slight organic radius */
+  .border-hand {
+    border: 2px solid oklch(var(--border));
+    border-radius: 1.25rem 1.5rem 1.15rem 1.4rem;
+  }
+
+  .shadow-soft {
+    box-shadow: 0 6px 0 -2px oklch(var(--border) / 0.08), 0 10px 24px -8px
+      oklch(var(--border) / 0.16);
+  }
+
+  .shadow-lift {
+    box-shadow: 0 8px 0 -2px oklch(var(--border) / 0.1), 0 18px 40px -12px
+      oklch(var(--border) / 0.22);
+  }
+
+  .text-gradient-rose {
+    background-image: linear-gradient(
+      100deg,
+      oklch(var(--primary)),
+      oklch(0.72 0.16 15)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .bg-doodle {
+    background-image: radial-gradient(
+        oklch(var(--primary) / 0.06) 1.5px,
+        transparent 1.6px
+      ), radial-gradient(oklch(var(--accent) / 0.05) 1.5px, transparent 1.6px);
+    background-size: 28px 28px, 28px 28px;
+    background-position: 0 0, 14px 14px;
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "donation-alias-copy",
+    "kind": "interactive",
+    "goal": "Copy the donation alias and see a confirmation",
+    "requirementIndexes": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "acceptanceCriteriaIndexes": [
+      9,
+      10
+    ],
+    "steps": [
+      "Open the page",
+      "Press Cómo Ayudar",
+      "Press Copiar alias de donación"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Kika Rescates"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Hay muchas formas de sumarte"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Copiado"
+      }
+    ]
+  }
+}

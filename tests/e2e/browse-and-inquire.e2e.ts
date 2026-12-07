@@ -4,9 +4,9 @@ import type { Locator, Screen } from "e2e";
 import { expect } from "e2e";
 
 /** Steps this flow's recording found already done; strict replay skips them, as they have nothing to replay. */
-const skippedSteps: readonly number[] = JSON.parse(process.env.CAFFEINE_E2E_SKIP_STEPS ?? "[]");
+const skippedSteps: readonly number[] = JSON.parse(process.env.E2E_SKIP_STEPS ?? "[]");
 
-const recording = process.env.CAFFEINE_E2E_MODE === "record" || process.env.CAFFEINE_E2E_MODE === "heal";
+const recording = process.env.E2E_MODE === "record" || process.env.E2E_MODE === "heal";
 
 /** Whether `holds` turns true within the assertion timeout. */
 async function eventually(holds: () => Promise<boolean>): Promise<boolean> {

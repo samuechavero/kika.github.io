@@ -11,7 +11,6 @@ import { WhatsAppIcon } from "./WhatsAppIcon";
 
 export function Layout({ children }: { children: ReactNode }) {
   const year = new Date().getFullYear();
-  const host = typeof window !== "undefined" ? window.location.hostname : "";
 
   return (
     <div className="flex min-h-screen flex-col bg-background">
@@ -79,16 +78,8 @@ export function Layout({ children }: { children: ReactNode }) {
         </div>
 
         <div className="border-t border-background/15">
-          <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-background/60 sm:flex-row md:px-6">
+          <div className="mx-auto flex max-w-6xl items-center justify-center px-4 py-5 text-center text-xs text-background/60 md:px-6">
             <span>© {year} Kika Rescates. Hecho con amor en Córdoba.</span>
-            <a
-              href={`https://caffeine.ai?utm_source=caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(host)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="transition-smooth hover:text-background"
-            >
-              Built with love using caffeine.ai
-            </a>
           </div>
         </div>
       </footer>
